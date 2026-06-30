@@ -15,7 +15,7 @@
         <kotlin.code.style>official</kotlin.code.style>
         <kotlin.compiler.jvmTarget>1.8</kotlin.compiler.jvmTarget>
         <kotlinx-coroutines.version>1.10.2</kotlinx-coroutines.version>
-        <jackson.version>2.19.1</jackson.version>
+        <jackson.version>2.22.0</jackson.version>
     </properties>
 
     <repositories>
